@@ -1,0 +1,3 @@
+[submodule "external/documentation"]
+	path = external/documentation
+	url = git@github.com:caudex-lang/documentation.git
